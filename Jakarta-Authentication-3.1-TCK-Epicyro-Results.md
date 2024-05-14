@@ -25,6 +25,45 @@
 ### JDK 21
 
 ```
+SHA256_GF=a22c2cadfc49307424d0f87da3f9916b23e066a1344f9bfda3de7820929b5af6
+GF_download=https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/8.0.0-M6/glassfish-8.0.0-M6.zip
+COORDINATES_AUTHENTICATION_API=artifactId=jakarta.authentication-api groupId=jakarta.authentication version=3.1.0
+SHA256_EPICYRO=94992f7e23a6a6ec3c265e9c649c6d7ad448516a251c0c6c6225214ddc33c007
+COORDINATES_EPICYRO=artifactId=epicyro groupId=org.glassfish.epicyro version=3.1.0
+SHA256_TCK=f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e
+********************************************************************************
+Completed running tests.
+Number of Tests Failed      = 
+Number of Tests with Errors = 
+********************************************************************************
+JDK_VERSION=openjdk version "21.0.2" 2024-01-16 OpenJDK Runtime Environment (build 21.0.2+13-58) OpenJDK 64-Bit Server VM (build 21.0.2+13-58, mixed mode, sharing)
+OS_DETAILS=PRETTY_NAME="Debian GNU/Linux 10 (buster)" NAME="Debian GNU/Linux" VERSION_ID="10" VERSION="10 (buster)" VERSION_CODENAME=buster ID=debian HOME_URL="https://www.debian.org/" SUPPORT_URL="https://www.debian.org/support" BUG_REPORT_URL="https://bugs.debian.org/"
+
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] Jakarta Authentication TCK - common 1.0-SNAPSHOT ... SUCCESS [  8.584 s]
+[INFO] Jakarta Authentication TCK - main 3.1.0 ............ SUCCESS [ 23.248 s]
+[INFO] Jakarta Authentication TCK - basic-authentication 3.1.0 SUCCESS [ 16.984 s]
+[INFO] Jakarta Authentication TCK - custom principal 3.1.0  SUCCESS [ 13.740 s]
+[INFO] Jakarta Authentication TCK - programmatic-authentication 3.1.0 SUCCESS [ 12.252 s]
+[INFO] Jakarta Authentication TCK - lifecycle 3.1.0 ....... SUCCESS [ 12.740 s]
+[INFO] Jakarta Authentication TCK - wrapping 3.1.0 ........ SUCCESS [ 12.374 s]
+[INFO] Jakarta Authentication TCK - register-session 3.1.0  SUCCESS [ 12.906 s]
+[INFO] Jakarta Authentication TCK - async-authentication 3.1.0 SUCCESS [ 13.843 s]
+[INFO] Jakarta Authentication TCK - status-codes 3.1.0 .... SUCCESS [ 12.316 s]
+[INFO] Jakarta Authentication TCK - dispatching 3.1.0 ..... SUCCESS [ 12.716 s]
+[INFO] Jakarta Authentication TCK - dispatching JSF CDI 3.1.0 SUCCESS [ 16.521 s]
+[INFO] Jakarta Authentication TCK - ejb-propagation 3.1.0 . SUCCESS [ 15.261 s]
+[INFO] Jakarta Authentication TCK - ejb-register-session 3.1.0 SUCCESS [ 14.769 s]
+[INFO] Jakarta Authentication TCK - authorization-propagation 3.1.0 SUCCESS [ 12.993 s]
+[INFO] Jakarta Authentication TCK - invoke EJB and CDI 3.1.0 SUCCESS [ 15.732 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Parent 3.1.0 SUCCESS [  0.955 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Common 3.1.0 SUCCESS [  1.576 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Servlet 3.1.0 SUCCESS [ 13.625 s]
+[INFO] Jakarta Authentication TCK - Profile SPI SOAP 3.1.0  SUCCESS [ 18.888 s]
+[INFO] Jakarta Authentication TCK - Signature Test 3.1.0 .. SUCCESS [  5.928 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
 
 ```
 
