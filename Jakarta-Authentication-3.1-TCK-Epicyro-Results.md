@@ -19,3 +19,17 @@
   Debian GNU/Linux 10 (buster)
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
+
+## Results
+
+### JDK 21
+
+```
+
+```
+
+### JDK 17
+
+```
+
+```
