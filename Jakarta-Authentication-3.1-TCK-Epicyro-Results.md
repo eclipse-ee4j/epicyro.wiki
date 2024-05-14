@@ -9,7 +9,7 @@
 - [x] TCK Version, digital SHA-256 fingerprint and download URL
   [Jakarta Authentication TCK 3.1](https://www.eclipse.org/downloads/download.php?file=/security/jakartaee11/staged/eftl/jakarta-authentication-tck-3.1.0.zip), SHA-256: `f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e`
 - [ ] Public URL of TCK Results Summary
-  
+  https://github.com/eclipse-ee4j/epicyro/wiki/Jakarta-Authentication-3.1-TCK-Epicyro-Results
 - [x] Any Additional Specification Certification Requirements
   None
 - [x] Java runtime used to run the implementation
