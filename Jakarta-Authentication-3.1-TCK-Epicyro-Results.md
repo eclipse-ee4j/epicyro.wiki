@@ -70,5 +70,43 @@ OS_DETAILS=PRETTY_NAME="Debian GNU/Linux 10 (buster)" NAME="Debian GNU/Linux" VE
 ### JDK 17
 
 ```
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] Jakarta Authentication TCK - common 1.0-SNAPSHOT ... SUCCESS [  6.217 s]
+[INFO] Jakarta Authentication TCK - main 3.1.0 ............ SUCCESS [ 26.243 s]
+[INFO] Jakarta Authentication TCK - basic-authentication 3.1.0 SUCCESS [ 23.562 s]
+[INFO] Jakarta Authentication TCK - custom principal 3.1.0  SUCCESS [ 18.998 s]
+[INFO] Jakarta Authentication TCK - programmatic-authentication 3.1.0 SUCCESS [ 16.710 s]
+[INFO] Jakarta Authentication TCK - lifecycle 3.1.0 ....... SUCCESS [ 17.952 s]
+[INFO] Jakarta Authentication TCK - wrapping 3.1.0 ........ SUCCESS [ 16.512 s]
+[INFO] Jakarta Authentication TCK - register-session 3.1.0  SUCCESS [ 17.685 s]
+[INFO] Jakarta Authentication TCK - async-authentication 3.1.0 SUCCESS [ 20.081 s]
+[INFO] Jakarta Authentication TCK - status-codes 3.1.0 .... SUCCESS [ 16.767 s]
+[INFO] Jakarta Authentication TCK - dispatching 3.1.0 ..... SUCCESS [ 16.570 s]
+[INFO] Jakarta Authentication TCK - dispatching JSF CDI 3.1.0 SUCCESS [ 23.604 s]
+[INFO] Jakarta Authentication TCK - ejb-propagation 3.1.0 . SUCCESS [ 19.740 s]
+[INFO] Jakarta Authentication TCK - ejb-register-session 3.1.0 SUCCESS [ 19.016 s]
+[INFO] Jakarta Authentication TCK - authorization-propagation 3.1.0 SUCCESS [ 17.471 s]
+[INFO] Jakarta Authentication TCK - invoke EJB and CDI 3.1.0 SUCCESS [ 21.697 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Parent 3.1.0 SUCCESS [  1.412 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Common 3.1.0 SUCCESS [  2.275 s]
+[INFO] Jakarta Authentication TCK - Profile SPI Servlet 3.1.0 SUCCESS [ 18.672 s]
+[INFO] Jakarta Authentication TCK - Profile SPI SOAP 3.1.0  SUCCESS [ 21.706 s]
+[INFO] Jakarta Authentication TCK - Signature Test 3.1.0 .. SUCCESS [  8.343 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
 
+SHA256_GF=3e8ee85bb7e6c664bc53e6c65bbb65254c806e568f84afd0ad6cf2f121eede8e
+GF_download=https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/8.0.0-JDK17-M6/glassfish-8.0.0-JDK17-M6.zip
+COORDINATES_AUTHENTICATION_API=artifactId=jakarta.authentication-api groupId=jakarta.authentication version=3.1.0
+SHA256_EPICYRO=94992f7e23a6a6ec3c265e9c649c6d7ad448516a251c0c6c6225214ddc33c007
+COORDINATES_EPICYRO=artifactId=epicyro groupId=org.glassfish.epicyro version=3.1.0
+SHA256_TCK=f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e
+********************************************************************************
+Completed running tests.
+Number of Tests Failed      = 
+Number of Tests with Errors = 
+********************************************************************************
+JDK_VERSION=openjdk version "17.0.2" 2022-01-18 OpenJDK Runtime Environment (build 17.0.2+8-86) OpenJDK 64-Bit Server VM (build 17.0.2+8-86, mixed mode, sharing)
+OS_DETAILS=PRETTY_NAME="Debian GNU/Linux 10 (buster)" NAME="Debian GNU/Linux" VERSION_ID="10" VERSION="10 (buster)" VERSION_CODENAME=buster ID=debian HOME_URL="https://www.debian.org/" SUPPORT_URL="https://www.debian.org/support" BUG_REPORT_URL="https://bugs.debian.org/"
 ```
