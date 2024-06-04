@@ -7,7 +7,7 @@
 - [x] Specification Name, Version and download URL
   [Jakarta Authentication, 3.1](https://jakarta.ee/specifications/authentication/3.1/)
 - [x] TCK Version, digital SHA-256 fingerprint and download URL
-  [Jakarta Authentication TCK 3.1](https://www.eclipse.org/downloads/download.php?file=/security/jakartaee11/staged/eftl/jakarta-authentication-tck-3.1.0.zip), SHA-256: `f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e`
+  [Jakarta Authentication TCK 3.1](https://www.eclipse.org/downloads/download.php?file=/security/jakartaee11/staged/eftl/jakarta-authentication-tck-3.1.0.zip), SHA-256: `6ab2e52127de2beabb396879d9d57a8e34bfd23114369b8960d87dd9afec296b`
 - [ ] Public URL of TCK Results Summary
   https://github.com/eclipse-ee4j/epicyro/wiki/Jakarta-Authentication-3.1-TCK-Epicyro-Results
 - [x] Any Additional Specification Certification Requirements
@@ -30,7 +30,7 @@ GF_download=https://jakarta.oss.sonatype.org/content/repositories/staging/org/gl
 COORDINATES_AUTHENTICATION_API=artifactId=jakarta.authentication-api groupId=jakarta.authentication version=3.1.0
 SHA256_EPICYRO=94992f7e23a6a6ec3c265e9c649c6d7ad448516a251c0c6c6225214ddc33c007
 COORDINATES_EPICYRO=artifactId=epicyro groupId=org.glassfish.epicyro version=3.1.0
-SHA256_TCK=f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e
+SHA256_TCK=6ab2e52127de2beabb396879d9d57a8e34bfd23114369b8960d87dd9afec296b
 ********************************************************************************
 Completed running tests.
 Number of Tests Failed      = 
@@ -101,7 +101,7 @@ GF_download=https://jakarta.oss.sonatype.org/content/repositories/staging/org/gl
 COORDINATES_AUTHENTICATION_API=artifactId=jakarta.authentication-api groupId=jakarta.authentication version=3.1.0
 SHA256_EPICYRO=94992f7e23a6a6ec3c265e9c649c6d7ad448516a251c0c6c6225214ddc33c007
 COORDINATES_EPICYRO=artifactId=epicyro groupId=org.glassfish.epicyro version=3.1.0
-SHA256_TCK=f4e594f025320592159f1a5603259780f47271b0233b75c44abd975f5d9c719e
+SHA256_TCK=6ab2e52127de2beabb396879d9d57a8e34bfd23114369b8960d87dd9afec296b
 ********************************************************************************
 Completed running tests.
 Number of Tests Failed      = 
